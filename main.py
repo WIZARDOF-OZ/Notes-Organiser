@@ -2,7 +2,7 @@ import mysql.connector
 from datetime import date
 import os
 
- # DATABASE CONNECTION
+# DATABASE CONNECTION
 # ------------------------------------------------------------
 con = mysql.connector.connect(
     host="localhost",
